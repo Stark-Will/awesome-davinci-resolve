@@ -10,6 +10,7 @@ Free DaVinci Resolve resources. Still won't fix your pacing.
 
 - [Snap Captions](https://ko-fi.com/s/67e49a15e7) — Fast, stylized captions.
 - [DaVinci Resolve AI Subtitles](https://github.com/tmoroney/auto-subs) — Python AI subtitle script for Resolve Free.
+- [WhisperWeb SRT Generator](https://whisperweb.art/tools/srt-generator) — Free browser-based Whisper speech-to-text utility to generate timecoded multilingual `.srt` subtitle files ready to drop straight into DaVinci Resolve Free timelines (100+ languages, zero installation).
 - [Reactor](https://www.steakunderwater.com/wesuckless/viewtopic.php?t=3067) — Fusion plugin manager.
 - [ClipDock](https://github.com/Srcanesen/ClipDock) — Search & import YouTube, Pexels, and Pinterest clips (Resolve Studio).
 - [Magic Animation](https://magic-toolkit.com/magicanimate) — Animate clips and titles on the timeline without keyframes.
